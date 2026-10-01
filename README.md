@@ -93,7 +93,7 @@ El notebook genera múltiples visualizaciones que se guardan en el directorio `g
 
 ## 👤 Autor
 
-**gtoledo1916-arch**
+**Ing. Gerardo Jafet Toledo Cañaveral**
 
 ## 📝 Licencia
 
